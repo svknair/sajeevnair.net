@@ -112,7 +112,7 @@ open("about.html","w",encoding="utf-8").write(page("about.html","About",about))
 # ---------- RESEARCH ----------
 R='''
     <h1>Research</h1>
-    <p class="lede">My research has three streams: AI in marketing, innovation and new product management, and marketing mix strategies and consumer response. A common thread is whether the information and products consumers encounter are what they appear to be.</p>
+    <p class="lede">My research has three streams: AI in marketing, innovation and new product management, and marketing mix strategies and consumer response. Across these streams, I study how marketing decisions and the information consumers rely on translate into choices, sales, and firm value.</p>
     <p>Abstracts and full papers are available on request.</p>
 
     <h2>Published</h2>
