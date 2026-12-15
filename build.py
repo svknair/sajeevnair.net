@@ -236,7 +236,6 @@ open("presentations.html","w",encoding="utf-8").write(page("presentations.html",
 # ---------- HONORS ----------
 H='''
     <h1>Honors &amp; Awards</h1>
-    <h2>Honors and awards</h2>
 '''
 for y,t in [("2026","<b>Stephen Shugan Award for Best Junior Faculty Paper</b>, jointly with Francesca Bonetti ($5,000), Artificial Intelligence in Management Conference, USC"),
  ("2026","<b>Best Business Research Award</b>, The Rise AI Summit Latin America"),
