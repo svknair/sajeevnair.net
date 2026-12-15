@@ -187,8 +187,8 @@ S='''
 
     <h2>University of Kansas</h2>
     <ul>
-      <li>Doctoral student recruitment every year since 2022: reviewing applications, shortlisting, and interviewing prospective students</li>
-      <li>Faculty search committees in 2023 and 2025 (two hires each)</li>
+      <li>Doctoral student recruitment: reviewing applications, shortlisting, and interviewing prospective students</li>
+      <li>Faculty search committees in 2023 and 2025</li>
       <li>Dissertation committee member for Ajmal Basheer</li>
       <li>Second-year comprehensive exam committee member for Majedeh Esmizadeh</li>
     </ul>
@@ -203,8 +203,8 @@ S='''
 
     <h2>Community</h2>
     <ul>
-      <li><b>Scouting America</b> (2024–present): helping at camps and Eagle Scout courts of honor, and serving on Eagle Scout boards of review</li>
-      <li><b>Educate A Kid</b> (2022–present): partnering with this Southern California-based nonprofit, which provides financial aid to underprivileged students in India, and connecting it with contacts in India who screen eligible students. <a href="https://www.educateakid.org">educateakid.org</a></li>
+      <li><b>Scouting America</b> (2024–present)</li>
+      <li><b>Educate A Kid</b> (2022–present), a Southern California-based nonprofit. <a href="https://www.educateakid.org">educateakid.org</a></li>
     </ul>
 '''
 open("service.html","w",encoding="utf-8").write(page("service.html","Service",S))
