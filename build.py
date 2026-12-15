@@ -152,14 +152,12 @@ open("research.html","w",encoding="utf-8").write(page("research.html","Research"
 # ---------- TEACHING ----------
 T='''
     <h1>Teaching</h1>
-    <p class="lede">Marketing is a practical, career-oriented discipline. I want students to think analytically, apply concepts creatively to real problems, and present recommendations convincingly.</p>
-
     <h2>Courses</h2>
     <h3>University of Kansas (undergraduate)</h3>
     <ul>
-      <li><b>Digital Marketing and Social Media</b> (MKTG 443), two sections, ongoing</li>
-      <li><b>Marketing Analytics</b> (MKTG 470), ongoing</li>
-      <li><b>Sales Analytics</b> (MKTG 428), first taught Spring 2023; I developed this new course</li>
+      <li><b>Digital Marketing and Social Media</b> (MKTG 443)</li>
+      <li><b>Marketing Analytics</b> (MKTG 470)</li>
+      <li><b>Sales Analytics</b> (MKTG 428), previously taught</li>
     </ul>
     <h3>University of Southern California</h3>
     <ul><li><b>Marketing Fundamentals</b>, the undergraduate marketing core course (instructor, Spring 2020)</li></ul>
