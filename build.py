@@ -118,7 +118,7 @@ R='''
     <h2>Published</h2>
 '''
 R+=paper("Lockdown Without Loss? A Natural Experiment of Net Payoffs from COVID-19 Lockdowns","Gerard J. Tellis, Ashish Sood, <b>Sajeev Nair</b>, and Nitish Sood (2023), <i>Journal of Public Policy &amp; Marketing</i>, 42(2), 133–151","Published",
- "Using a natural experiment, we show that COVID-19 lockdowns reduced infections but at substantial cost to consumers and the economy. Media coverage: Forbes.com (“Here’s How Much It Cost To Prevent A Single Covid Infection Via Lockdown”) and Phys.org (“COVID-19 lockdowns reduced disease spread, but with costs”).")
+ "Using a natural experiment, we show that COVID-19 lockdowns reduced infections but at substantial cost to consumers and the economy. Media coverage: Forbes.com (<a href="https://www.forbes.com/sites/ericmack/2023/03/08/heres-how-much-it-cost-to-prevent-a-single-covid-infection-via-lockdown/" target="_blank" rel="noopener">“Here’s How Much It Cost To Prevent A Single Covid Infection Via Lockdown”</a>) and Phys.org (<a href="https://phys.org/news/2023-03-covid-lockdowns-disease.html" target="_blank" rel="noopener">“COVID-19 lockdowns reduced disease spread, but with costs”</a>).")
 R+='''
     <h2>AI in marketing</h2>
 '''
