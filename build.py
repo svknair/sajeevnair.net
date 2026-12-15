@@ -58,7 +58,7 @@ home='''
       <div>
         <h1>Sajeev Nair</h1>
         <p class="lede">I am an assistant professor of marketing at the University of Kansas School of Business. I study how firms&#8217; marketing decisions shape consumer choices, sales, and firm value, and what happens when consumers rely on artificial intelligence to process marketplace information for them.</p>
-        <p>I am a quantitative modeler. My research combines econometrics and causal inference with text and image analysis, machine learning, and large language models to produce insights managers can use. Before my doctoral studies, I spent nearly a decade in sales and marketing, mostly in consumer goods.</p>
+        <p>I am an empirical researcher who works with large field datasets. My work combines econometrics and causal inference with text and image analysis, machine learning, and large language models to produce insights practitioners can use. Before my doctoral studies, I spent nearly a decade in industry in sales and marketing roles.</p>
         <p><a class="btn" href="research.html">Read my research</a></p>
         <ul class="links">
           <li><a href="mailto:sajeev.nair@ku.edu">sajeev.nair@ku.edu</a></li>
